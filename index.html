@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kheoni Wildlife Sanctuary</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f1f5f1;
+            color: #26352a;
+        }
+
+        header {
+            background: #123d29;
+            color: white;
+            text-align: center;
+            padding: 30px 10px;
+        }
+
+        header h1 {
+            font-size: 30px;
+            margin-bottom: 10px;
+          background: linear-gradient(90deg,green,pink,#ccc,yellow);
+          background-clip:text;
+          -webkit-text-fill-color:transparent;
+        }
+
+        header p {
+            font-size: 16px;
+            color: #c8e6c9;
+        }
+
+        nav {
+            background: #24613d;
+            padding: 15px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+            font-weight: bold;
+            font-size: 13px;
+            padding: 6px 10px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #b7ed8b;
+            background: #123d29;
+            border-radius: 6px;
+        }
+
+        .hero {
+            background:
+                linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+                url("ghans1.png");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            color: white;
+            text-align: center;
+            padding: 120px 15px;
+        }
+
+        .hero h2 {
+            font-size: 32px;
+            margin-bottom: 15px;
+          background: linear-gradient(90deg,blueviolet,pink,cyan);
+            background-clip:text;
+          -webkit-text-fill-color: transparent;
+        }
+
+        .hero p {
+            font-size: 18px;
+            line-height: 1.7;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        section {
+            padding: 35px 0;
+        }
+
+        section h2 {
+            color: #17613b;
+            margin-bottom: 18px;
+            border-bottom: 2px solid #75a76a;
+            padding-bottom: 10px;
+        }
+
+        section p {
+            line-height: 1.8;
+            font-size: 16px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 18px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card img {
+            width: 100%;
+            
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .card h3 {
+            color: #24613d;
+            margin: 12px 0 8px;
+        }
+
+        .emoji {
+            font-size: 45px;
+            margin-bottom: 5px;
+        }
+
+        .info {
+            background: #e0eddf;
+            padding: 20px;
+            border-radius: 10px;
+            line-height: 2;
+        }
+
+        
+        .more-box {
+            text-align: center;
+            margin-top: 25px;
+        }
+
+        details summary {
+            background: #24613d;
+            color: white;
+            padding: 12px 24px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 15px;
+            list-style: none;
+            display: inline-block;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+            transition: 0.3s;
+        }
+
+        details summary::-webkit-details-marker {
+            display: none;
+        }
+
+        details summary:hover {
+            background: #123d29;
+            transform: scale(1.03);
+        }
+
+        
+        .more-photos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 18px;
+            margin-top: 25px;
+            text-align: center;
+        }
+
+        footer {
+            background: #123d29;
+            color: white;
+            text-align: center;
+            padding: 25px 10px;
+            margin-top: 20px;
+            line-height: 1.8;
+        }
+
+        @media(max-width: 600px) {
+            header h1 {
+                font-size: 23px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 4px;
+            }
+
+            .hero h2 {
+                font-size: 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    
+    <header>
+        <h1>🌳 KHEONI WILDLIFE SANCTUARY</h1>
+        <p>खेओनी वन्यजीव अभयारण्य - मध्य प्रदेश</p>
+    </header>
+
+    
+    <nav>
+        <a href="#home">HOME</a>
+        <a href="#about">ABOUT</a>
+        <a href="#animals">ANIMALS</a>
+        <a href="#birds">BIRDS</a>
+        <a href="#forest">FOREST</a>
+        <a href="#contact">CONTACT</a>
+    </nav>
+
+    
+    <div class="hero" id="home">
+        <h2>WELCOME TO KHEONI SANCTUARY</h2>
+        <p>
+            प्रकृति की सुंदरता और वन्यजीवों का अनोखा संसार।<br>
+            आइए, खेओनी अभयारण्य को जानें।
+        </p>
+    </div>
+
+    <div class="container">
+
+      
+        <section id="about">
+            <h2>About Kheoni Sanctuary</h2>
+            <p>
+                खेओनी वन्यजीव अभयारण्य मध्य प्रदेश के देवास और सीहोर जिलों में स्थित है।
+                यह अभयारण्य प्राकृतिक जंगलों और अनेक प्रकार के वन्यजीवों के लिए प्रसिद्ध है।
+                इसका क्षेत्रफल लगभग 134.778 वर्ग किलोमीटर है। यहाँ सागौन, तेंदू और बाँस जैसे पेड़ पाए जाते हैं।
+                यह अभयारण्य प्रकृति और वन्यजीवों के संरक्षण में महत्वपूर्ण भूमिका निभाता है।
+            </p>
+        </section>
+
+        
+        <section>
+            <h2>Important Information</h2>
+            <div class="info">
+                <b>नाम:</b> खेओनी वन्यजीव अभयारण्य<br>
+                <b>राज्य:</b> मध्य प्रदेश<br>
+                <b>जिले:</b> देवास और सीहोर<br>
+                <b>क्षेत्रफल:</b> 134.778 वर्ग किलोमीटर<br>
+                <b>वन का प्रकार:</b> शुष्क पर्णपाती वन<br>
+                <b>प्रमुख वृक्ष:</b> सागौन, तेंदू और बाँस
+            </div>
+        </section>
+
+      
+        <section id="animals">
+            <h2>Wild Animals</h2>
+
+            <div class="cards">
+                <div class="card">
+                    <img src="tiger.png" alt="बाघ">
+                    <h3>बाघ (Tiger)</h3>
+                    <p>बाघ इस जंगल का महत्वपूर्ण वन्यजीव है।</p>
+                </div>
+
+                <div class="card">
+                    <img src="Leopard.png" alt="तेंदुआ">
+                    <h3>तेंदुआ (Leopard)</h3>
+                    <p>तेंदुआ एक मांसाहारी जंगली जानवर है।</p>
+                </div>
+
+                <div class="card">
+                    <img src="Chital.png" alt="चीतल">
+                    <h3>चीतल (Chital)</h3>
+                    <p>चीतल एक सुंदर चित्तीदार हिरण है। इसके शरीर पर सफेद धब्बे होते हैं।</p>
+                </div>
+
+                <div class="card">
+                    <img src="nilgai.png" alt="नीलगाय">
+                    <h3>नीलगाय (Nilgai)</h3>
+                    <p>नीलगाय भारत में पाया जाने वाला एक बड़ा शाकाहारी वन्य जीव है।</p>
+                </div>
+
+                <div class="card">
+                    <img src="wildboar.png" alt="जंगली सूअर">
+                    <h3>जंगली सूअर (Wildboar)</h3>
+                    <p>जंगली सूअर जंगल में रहने वाला एक सर्वाहारी वन्य जीव है।</p>
+                </div>
+
+                <div class="card">
+                    <img src="fox.png" alt="लोमड़ी">
+                    <h3>Indian Fox (भारतीय लोमड़ी)</h3>
+                    <p>भारतीय लोमड़ी एक छोटा जंगली जीव है। यह छोटे जीवों, कीड़ों और फलों को खाती है।</p>
+                </div>
+
+                <div class="card">
+                    <img src="bear.png" alt="भालू">
+                    <h3>भारतीय भालू (Sloth Bear)</h3>
+                    <p>स्लॉथ भालू जंगल में रहने वाला वन्य जीव है। यह मुख्य रूप से दीमक, चींटियाँ और फल खाता है।</p>
+                </div>
+
+                <div class="card">
+                    <img src="jackal.png" alt="सियार">
+                    <h3>सियार (Golden Jackal)</h3>
+                    <p>सियार जंगल और खुले क्षेत्रों में रहने वाला एक वन्य जीव है। यह छोटे जीव और फल खाता है।</p>
+                </div>
+            </div>
+
+            
+            <div class="more-box">
+                <details>
+                    <summary>📸 All Photos (और फोटो देखें)</summary>
+
+                    <div class="more-photos">
+                        <div class="card">
+                            <img src="SambarDeer.png" alt="सांभर हिरण">
+                            <h3>सांभर हिरण</h3>
+                            <p>सांभर भारत में पाया जाने वाला बड़ा हिरण है।</p>
+                        </div>
+
+                        <div class="card">
+                            <img src="IndianHare.png" alt="जंगली खरगोश">
+                            <h3>जंगली खरगोश</h3>
+                            <p>खरगोश एक छोटा शाकाहारी वन्य जीव है।</p>
+                        </div>
+
+                        <div class="card">
+                            <img src="langur.png" alt="लंगूर">
+                            <h3>लंगूर (Langur)</h3>
+                            <p>लंगूर पेड़ों पर रहने वाला एक सामाजिक जीव है।
+यह पत्तियाँ, फल और फूल खाता है।</p>
+                        </div>
+
+                      <div class="card">
+    <img src="mongoose.png" alt="नेवला">
+    <h3>नेवला (Mongoose)</h3>
+    <p>नेवला एक छोटा वन्य जीव है।</p>
+                      </div>
+
+<div class="card">
+    <img src="porcupine.png" alt="साही">
+    <h3>साही (Porcupine)</h3>
+    <p>साही के शरीर पर नुकीले काँटे होते हैं।
+यह मुख्य रूप से जड़ें, फल और पौधों के भाग खाता है।</p>
+</div>
+
+                      <div class="card">
+    <img src="junglecat.png" alt="जंगली बिल्ली">
+    <h3>जंगली बिल्ली (Jungle Cat)</h3>
+    <p>जंगली बिल्ली जंगल और घास के मैदानों में रहती है।
+    यह चूहे, पक्षी और छोटे जीवों का शिकार करती है।</p>
+                      </div>
+                      
+                    </div>
+                </details>
+            </div>
+        </section>
+
+        
+        <section id="birds">
+            <h2>Birds of Kheoni</h2>
+
+            <div class="cards">
+                <div class="card">
+                    <img src="parrot.png">
+                    <h3>Parrot (तोता)</h3>
+                    <p>तोता एक सुंदर और बुद्धिमान पक्षी है।
+यह फल, बीज और हरी मिर्च खाना पसंद करता है।</p>
+                </div>
+
+                <div class="card">
+                    <img src="Dove.png">
+                    <h3>कबूतर / फाख्ता (Dove)</h3>
+                    <p>फाख्ता एक शांत स्वभाव वाला पक्षी है।
+यह दाने और छोटे बीज खाता है।</p>
+                </div>
+
+                <div class="card">
+                    <img src="bulbul.png">
+                    <h3>बुलबुल (Bulbul)</h3>
+                    <p>बुलबुल अपनी मधुर आवाज के लिए जानी जाती है।</p>
+                </div>
+
+<div class="card">
+                    <img src="Hornbill.png">
+                    <h3>बुलबुल (Bulbul)</h3>
+                    
+</div>
+              
+            </div>
+
+            
+            <div class="more-box">
+                <details>
+                    <summary>📸 All Photos (पक्षियों की और फोटो)</summary>
+
+                    <div class="more-photos">
+                        <div class="card">
+                            <img src="bird_peacock.png" alt="मोर">
+                            <h3>मोर (Peacock)</h3>
+                            <p>मोर भारत का राष्ट्रीय पक्षी है और जंगल में सुंदर दिखता है।</p>
+                        </div>
+
+                        <div class="card">
+                            <img src="bird_owl.png" alt="उल्लू">
+                            <h3>उल्लू (Owl)</h3>
+                            <p>उल्लू रात में सक्रिय रहने वाला पक्षी है।</p>
+                        </div>
+
+                        <div class="card">
+                            <img src="bird_kingfisher.png" alt="किंगफिशर">
+                            <h3>किंगफिशर (Kingfisher)</h3>
+                            <p>जल स्रोतों के पास रंगीन किंगफिशर पक्षी दिखते हैं।</p>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </section>
+
+        
+        <section id="forest">
+            <h2>Forest and Plants</h2>
+            <p style="margin-bottom: 18px;">
+                खेओनी अभयारण्य में मुख्य रूप से शुष्क पर्णपाती वन पाए जाते हैं। यहाँ सागौन,
+                तेंदू, बाँस, पलाश और अन्य प्रकार के पेड़-पौधे मिलते हैं।
+                जंगल वन्यजीवों को भोजन, पानी और रहने के लिए प्राकृतिक वातावरण प्रदान करता है।
+            </p>
+
+            
+            <div class="more-box">
+                <details>
+                    <summary>📸 All Photos (जंगल और पेड़ों की फोटो)</summary>
+
+                    <div class="more-photos">
+                        <div class="card">
+                            <img src="forest_teak.png" alt="सागौन के पेड़">
+                            <h3>सागौन के वन</h3>
+                            <p>अभयारण्य में सागौन के ऊँचे और उपयोगी वृक्ष पाए जाते हैं।</p>
+                        </div>
+
+                        <div class="card">
+                            <img src="forest_bamboo.png" alt="बाँस के झुरमुट">
+                            <h3>बाँस के वन</h3>
+                            <p>घने बाँस के झुरमुट जंगल की हरियाली बढ़ाते हैं।</p>
+                        </div>
+
+                        <div class="card">
+                            <img src="forest_palash.png" alt="पलाश के फूल">
+                            <h3>पलाश (Flame of the Forest)</h3>
+                            <p>वसंत ऋतु में पलाश के लाल-नारंगी फूल जंगल को सजाते हैं।</p>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </section>
+
+        
+        <section>
+            <h2>Importance of Wildlife Sanctuary</h2>
+            <p>
+                वन्यजीव अभयारण्य का मुख्य उद्देश्य जंगली जानवरों और उनके प्राकृतिक आवास
+                की रक्षा करना है। जंगलों से पर्यावरण संतुलित रहता है। हमें पेड़ों की कटाई
+                और वन्यजीवों के शिकार को रोकना चाहिए।
+            </p>
+        </section>
+
+    </div>
+
+    
+    <footer id="contact">
+        <h3>KHEONI WILDLIFE SANCTUARY</h3>
+        <p>Save Wildlife | Save Forest | Save Nature</p>
+        <p>Created by: GORELAL CHOUHAN</p>
+        <p>Contact: 9301649641</p>
+        <p>Email: gorelalbhaiji@gmail.com</p>
+        <p>© 2026-27 All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
